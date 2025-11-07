@@ -1,0 +1,74 @@
+:root
+{
+  --ocean1:#0a7f6b;
+  --ocean2:#0e9cab;
+  --ink:#0b1f1f;
+  --glass: rgba(255,255,255,.6);
+}
+
+body
+{
+  background: radial-gradient(1200px 600px at 20% -10%, #e6fff8, #f5fffb 40%, #ffffff 100%);
+  color: var(--ink);
+  letter-spacing:.1px;
+}
+
+.detail-hero
+{
+  background: linear-gradient(90deg, var(--ocean1), var(--ocean2));
+  color:#fff;
+  border-radius: 16px;
+  padding: 28px 28px 24px;
+  box-shadow: 0 8px 20px rgba(10,127,107,.25);
+  position:relative;
+  overflow:hidden;
+}
+.detail-hero .bubble
+{
+  position:absolute; inset:auto -60px -60px auto; width:220px; height:220px; 
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.65), transparent 60%);
+  border-radius:50%;
+  filter: blur(2px);
+}
+
+.glass
+{
+  background: var(--glass);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,.6);
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(14,156,171,.12);
+}
+
+.info-grid
+{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:18px 28px;
+}
+.info-item small
+{
+  display:block; opacity:.7; font-weight:600; text-transform:uppercase; letter-spacing:.08em;
+}
+.info-item .value
+{
+  font-size:1.05rem;
+}
+
+.badge-species
+{
+  background:rgba(255,255,255,.22); color:#fff; border:1px solid rgba(255,255,255,.45);
+  padding:.45rem .7rem; border-radius:999px; backdrop-filter: blur(2px);
+}
+
+
+.btn-outline-glass
+{
+  border:1px solid rgba(11,31,31,.25);
+  background:#fff;
+}
+.btn-danger-soft
+{
+  background:#ffe7e7; color:#b02a37; border:1px solid #f5c2c7;
+}

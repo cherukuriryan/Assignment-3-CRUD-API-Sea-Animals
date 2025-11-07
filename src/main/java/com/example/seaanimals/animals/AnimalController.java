@@ -5,7 +5,7 @@ import org.springframework.http.ResponseEntity;
 import java.util.List;
 
 @RestController
-@RequestMapping("/animals")
+@RequestMapping("/api/animals")
 @CrossOrigin(origins = "*")
 
 public class AnimalController
